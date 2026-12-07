@@ -25,4 +25,4 @@ Students select their academic program and major to map their competencies and s
 - [John Lee Abarquez] – Developer
 
 ## Live Link
-- [Add your GitHub Pages link once deployed]
+- [(https://abarquezjohnlee8-del.github.io/JohnLee-Final-Project-IT232026/)]
