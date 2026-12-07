@@ -1,40 +1,15 @@
 # User Stories
-<!--
-A user story describes ONE thing a user wants to do, from their point of view.
-Write 3–5 stories using this format:
 
-As a [type of user], I want to [do something] so that [I get this benefit].
+### Feature: Navigation & Profile Dashboard
+US1: As an OJT student, I want to navigate from the landing page to my profile dashboard so that I can see my greeting and access the Skill Map form.
 
-Tips:
-- Give each story an ID (US1, US2...). You'll use these IDs in acceptance-criteria.md.
-- One action per story. If you see "and" in the middle, split it into two stories.
-- The "so that" part is the reason. If you can't think of one, you may not need that feature.
-- Put your most important story first. That's the one you'll build first.
+### Feature: Skill Map Form & Program Selection
+US2: As an OJT student, I want to enter my profile details, select my program and major, and check off my skills so that I can save my competency profile to the Student Information System.
 
-Example:
-US1: As a customer, I want to see today's menu with prices so that I can decide what to order.
+### Feature: Student Information System (SIS) Records
+US3: As an OJT coordinator or student, I want to view saved student records and delete outdated entries so that I can review accurate student profiles and competencies.
 
-US - User Story
--->
+### Feature: Form Reset & Quick Access
+US4: As an OJT student, I want to clear the Skill Map form with one click so that I can re-enter my information cleanly if I make a mistake.
 
-### Feature: 
-US1:
-
-US2:
-
-US3:
-
-### Feature: 
-US1:
-
-US2:
-
-US3:
-
-### Feature:
-US1:
-
-US2:
-
-US3:
-
+US5: As an OJT student, I want to jump directly from the dashboard or form to the Student Information System list so that I can check my saved record anytime.
